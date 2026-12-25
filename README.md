@@ -1,0 +1,38 @@
+# 烛芯 Candlewick
+
+一个原创的 3D 动画风开放世界游戏：蜡烛小人住在没有太阳的岛上，走进两千年的金融史，把冻住的日子一天一天点亮。
+An original 3D open-world game in an anime style: little candle people on an isle without a sun walk through two thousand years of financial history, and light its frozen days one by one.
+
+![烛芯 Candlewick](pictures/title.jpg)
+
+## 下载 Download
+
+**[到 Releases 页面下载最新的 zip　Get the latest zip from the Releases page](../../releases/latest)**
+
+1. 下载 `Candlewick-Windows.zip`，**先完整解压缩**。
+2. 打开文件夹里的 `Candlewick.exe`。
+3. Windows 可能会提示「未知发布者」，因为这个程序没有买数字签名。按「更多信息」可以看到「仍要运行」。不放心的话，就不要打开。
+
+Download `Candlewick-Windows.zip`, **unpack the whole of it first**, and open `Candlewick.exe` in the folder. Windows may warn of an unknown publisher, because the program carries no paid signature: "More info" shows "Run anyway". If you do not trust it, leave it closed.
+
+## 需要什么 What you need
+
+- Windows 10 或 11（64 位），键盘和鼠标　Windows 10 or 11 (64 bit), a keyboard and a mouse
+- 有独立显卡会顺很多；太卡的话在设置里把画质调低　A real graphics card helps a lot; if it stutters, lower the picture quality in the settings
+- 不需要网络，不需要账号。进度只存在你自己的电脑里　No network and no account. Your progress stays on your own computer
+- 中文和英文，都有配音　Chinese and English, both with voices
+
+## 里面有什么 What is in it
+
+- 一条完整的主线，每一章结尾都有一段动画　A whole main story with a film at the end of each part
+- 三个可以慢慢学的地方：回测塔（交易）、慢蜂园（投资）、铁链井（加密币）　Three places to learn at your own pace: the Backtest Spire (trading), the Slow Hives (investing) and the Chain Well (crypto)
+
+![芯港镇 Wickhaven](pictures/town.jpg)
+
+![纸山 The Paper Peaks](pictures/rome.jpg)
+
+## 说明 Notes
+
+- 游戏里的交易、投资和加密币内容只用来学习，**不是投资建议**。　What the game teaches is for learning. **It is no investment advice.**
+- 人物模型 Models: INS - CraftTable
+- 请不要把游戏里的模型、配音和动画拆出来转发。　Please do not take the models, voices and films out of the game and pass them on.
