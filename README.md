@@ -22,6 +22,10 @@ Download `Candlewick-Windows.zip`, **unpack the whole of it first**, and open `C
 - 不需要网络，不需要账号。进度只存在你自己的电脑里　No network and no account. Your progress stays on your own computer
 - 中文和英文，都有配音　Chinese and English, both with voices
 
+## 1.2 有什么新的 What is new in 1.2
+
+- 人物的声音前后一致了：全部中英文语音逐句检查了一遍，听起来像换了个人的台词都重新录了，包括开场老灯的那一句。　Voices hold together: every line in Chinese and English was checked, and those that sounded like somebody else are recorded anew, Old Taper’s in the prologue among them.
+
 ## 1.1 有什么新的 What is new in 1.1
 
 - 新的登录页：十三根蜡烛立在海上；按下「点击进入」，镜头会一路飞进黑太阳。　A new first page: thirteen candles in the sea, and a flight into the black sun when you go in.
@@ -30,7 +34,7 @@ Download `Candlewick-Windows.zip`, **unpack the whole of it first**, and open `C
 - 人走路、抬手的动作更自然。　People walk and use their hands more naturally.
 - 新的图标。　A new icon.
 
-1.0 的进度会留着，直接打开新版就能接着玩。　Journeys from 1.0 go on in the new version.
+旧版的进度会留着，直接打开新版就能接着玩。　Journeys from older versions go on in the new one.
 
 ## 里面有什么 What is in it
 
