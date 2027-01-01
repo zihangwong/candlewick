@@ -22,6 +22,16 @@ Download `Candlewick-Windows.zip`, **unpack the whole of it first**, and open `C
 - 不需要网络，不需要账号。进度只存在你自己的电脑里　No network and no account. Your progress stays on your own computer
 - 中文和英文，都有配音　Chinese and English, both with voices
 
+## 1.1 有什么新的 What is new in 1.1
+
+- 新的登录页：十三根蜡烛立在海上；按下「点击进入」，镜头会一路飞进黑太阳。　A new first page: thirteen candles in the sea, and a flight into the black sun when you go in.
+- 芯港镇和几座古城用新的房屋、树和石头重建，草和云的画法也更柔和。　Wickhaven and the old towns are rebuilt, with new trees and rocks and a softer painted look.
+- 火焰会跟着风走；衣服有了重量，会贴着身体垂下来。　Flames follow the wind, and clothes have weight and lie on the body.
+- 人走路、抬手的动作更自然。　People walk and use their hands more naturally.
+- 新的图标。　A new icon.
+
+1.0 的进度会留着，直接打开新版就能接着玩。　Journeys from 1.0 go on in the new version.
+
 ## 里面有什么 What is in it
 
 - 一条完整的主线，每一章结尾都有一段动画　A whole main story with a film at the end of each part
